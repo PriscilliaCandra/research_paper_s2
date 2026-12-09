@@ -1,0 +1,19 @@
+section,input,engine_vdot,engine_easy,engine_marathon,engine_threshold,engine_interval,engine_repetition,book_value_or_page_ref_FILL_BY_OWNER,match_yes_no_FILL_BY_OWNER
+5K time to VDOT,5K 16:00,64.58,,,,,,Table 5.1 (4th ed.): interpolated VDOT 64.54; engine 64.58; difference +0.04,yes
+5K time to VDOT,5K 18:00,56.32,,,,,,Table 5.1 (4th ed.): interpolated VDOT 56.31; engine 56.32; difference +0.01,yes
+5K time to VDOT,5K 20:00,49.81,,,,,,Table 5.1 (4th ed.): interpolated VDOT 49.86; engine 49.81; difference -0.05,yes
+5K time to VDOT,5K 22:00,44.54,,,,,,Table 5.1 (4th ed.): interpolated VDOT 44.60; engine 44.54; difference -0.06,yes
+5K time to VDOT,5K 24:00,40.2,,,,,,Table 5.1 (4th ed.): interpolated VDOT 40.27; engine 40.2; difference -0.07,yes
+5K time to VDOT,5K 25:00,38.31,,,,,,Table 5.1 (4th ed.): interpolated VDOT 38.36; engine 38.31; difference -0.05,yes
+5K time to VDOT,5K 27:00,34.96,,,,,,Table 5.1 (4th ed.): interpolated VDOT 35.00; engine 34.96; difference -0.04,yes
+5K time to VDOT,5K 30:00,30.82,,,,,,Table 5.1 (4th ed.): interpolated VDOT 30.82; engine 30.82; difference +0.00,yes
+5K time to VDOT,5K 35:00,25.57,,,,,,below the range of Table 5.1 of the book (VDOT 30 to 65 read); not checked,not checked
+zone paces per km,VDOT 30,30,07:20 - 08:06 /km,06:54 /km,06:24 /km,05:53 /km,05:34 /km,Table 5.2 (4th ed.): E 7:27-8:14; M 7:03; T 6:24; I I 400 m 2:22 (5:55 per km); R 200 m 67 s. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 35,35,06:30 - 07:12 /km,06:07 /km,05:40 /km,05:12 /km,04:55 /km,Table 5.2 (4th ed.): E 6:36-7:21; M 6:10; T 5:40; I I 400 m 2:05 (5:12 per km); R 400 m 1:57. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 40,40,05:51 - 06:29 /km,05:30 /km,05:06 /km,04:40 /km,04:25 /km,Table 5.2 (4th ed.): E 5:56-6:38; M 5:29; T 5:06; I 4:42; R 400 m 1:44. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 45,45,05:19 - 05:54 /km,05:00 /km,04:38 /km,04:15 /km,04:01 /km,Table 5.2 (4th ed.): E 5:23-6:03; M 4:57; T 4:38; I 4:16; R 400 m 94 s. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 50,50,04:54 - 05:26 /km,04:36 /km,04:15 /km,03:54 /km,03:41 /km,Table 5.2 (4th ed.): E 4:56-5:34; M 4:31; T 4:15; I 3:55; R 400 m 87 s. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 55,55,04:32 - 05:02 /km,04:15 /km,03:56 /km,03:36 /km,03:25 /km,Table 5.2 (4th ed.): E 4:34-5:10; M 4:10; T 3:56; I 3:37; R 400 m 81 s. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 60,60,04:13 - 04:41 /km,03:58 /km,03:40 /km,03:22 /km,03:11 /km,Table 5.2 (4th ed.): E 4:15-4:49; M 3:52; T 3:40; I 3:23; R 400 m 75 s. See the summary in Section III-B,"threshold identical; interval, marathon and repetition within a few s/km; easy range 2-9 s/km faster in the engine"
+zone paces per km,VDOT 65,65,03:57 - 04:24 /km,03:43 /km,03:26 /km,03:09 /km,02:59 /km,not read from the book (VDOT 65 and 70 not transcribed),not checked
+zone paces per km,VDOT 70,70,03:44 - 04:08 /km,03:30 /km,03:14 /km,02:58 /km,02:48 /km,not read from the book (VDOT 65 and 70 not transcribed),not checked

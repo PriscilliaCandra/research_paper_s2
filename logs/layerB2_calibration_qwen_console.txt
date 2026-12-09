@@ -1,0 +1,18 @@
+profile P07 baseline chars 22653 prompt chars 34254
+{
+ "model": "qwen2.5:3b",
+ "profile": "P07",
+ "num_ctx": 32768,
+ "num_predict": 24000,
+ "wall_s": 36.2,
+ "done_reason": "stop",
+ "prompt_tokens": 8280,
+ "output_tokens": 924,
+ "prompt_eval_s": 2.0,
+ "eval_s": 22.4,
+ "tok_per_s": 41.3,
+ "load_s": 11.6,
+ "raw_chars": 4377,
+ "json_ok": true,
+ "validator": "FAIL: week count mismatch: expected 8, got 1"
+}

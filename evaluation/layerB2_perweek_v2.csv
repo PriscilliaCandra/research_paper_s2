@@ -1,0 +1,81 @@
+﻿model,profile,week,wall_s,done_reason,prompt_tokens,output_tokens,json_ok,validator
+qwen2.5:3b,P02,1,17.3,stop,2320,939,False,NO_JSON: JSONDecodeError
+qwen2.5:3b,P02,2,9.6,stop,2320,889,True,"FAIL: week 2: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,3,9.8,stop,2320,907,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,4,9.4,stop,2313,868,True,"FAIL: week 4: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,5,12.0,stop,2320,1115,True,"FAIL: week 5: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,6,9.9,stop,2320,915,True,"FAIL: week 6: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,7,9.4,stop,2312,868,True,"FAIL: week 7: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P02,8,11.1,stop,2319,1027,True,"FAIL: week 8: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,1,10.2,stop,2319,936,True,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,2,33.9,stop,2319,3167,True,PASS
+qwen2.5:3b,P07,3,9.8,stop,2319,910,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,4,10.4,stop,2312,974,True,"FAIL: week 4: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,5,10.5,stop,2319,982,True,"FAIL: week 5: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,6,10.7,stop,2319,996,True,"FAIL: week 6: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,7,10.2,stop,2311,948,True,"FAIL: week 7: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P07,8,9.3,stop,2317,856,True,"FAIL: week 8: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,1,11.1,stop,2321,1018,True,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,2,10.1,stop,2321,944,True,"FAIL: week 2: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,3,14.0,stop,2321,1317,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,4,9.4,stop,2314,869,True,"FAIL: week 4: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,5,10.5,stop,2321,972,True,"FAIL: week 5: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,6,11.5,stop,2321,1077,False,NO_JSON: JSONDecodeError
+qwen2.5:3b,P09,7,33.5,stop,2313,3148,True,"FAIL: week count mismatch: expected 1, got 7"
+qwen2.5:3b,P09,8,10.6,stop,2319,987,True,"FAIL: week 8: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,1,11.1,stop,2363,1016,True,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,2,10.7,stop,2363,998,True,"FAIL: week 2: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,3,9.8,stop,2363,910,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,4,10.6,stop,2355,980,True,"FAIL: week 4: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,5,7.9,stop,2363,725,True,"FAIL: week 5: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,6,9.5,stop,2363,876,True,"FAIL: week 6: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,7,9.7,stop,2354,896,True,"FAIL: week 7: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,8,11.7,stop,2357,1092,True,"FAIL: week 8: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,1,10.6,stop,2336,975,True,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,2,28.0,stop,2336,2561,True,PASS
+qwen2.5:3b,P13,3,9.8,stop,2337,903,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,4,11.5,stop,2329,1060,True,"FAIL: week 4: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,5,33.5,stop,2336,2935,True,PASS
+qwen2.5:3b,P13,6,12.3,stop,2337,1044,True,"FAIL: week 6: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,7,8.0,stop,2328,673,True,"FAIL: week 7: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P13,8,25.9,stop,2333,2243,True,PASS
+llama3.2:3b,P02,1,29.0,stop,2269,1931,True,PASS
+llama3.2:3b,P02,2,25.4,stop,2269,2029,True,PASS
+llama3.2:3b,P02,3,12.5,stop,2269,977,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P02,4,50.6,length,2266,4096,False,NO_JSON: JSONDecodeError
+llama3.2:3b,P02,5,17.5,stop,2269,1403,True,"FAIL: week count mismatch: expected 1, got 4"
+llama3.2:3b,P02,6,17.1,stop,2269,1371,True,"FAIL: week count mismatch: expected 1, got 4"
+llama3.2:3b,P02,7,23.0,stop,2265,1839,True,"FAIL: week 7: week_number mismatch, got 1"
+llama3.2:3b,P02,8,39.2,stop,2271,3116,True,"FAIL: week count mismatch: expected 1, got 8"
+llama3.2:3b,P07,1,21.9,stop,2269,1747,True,PASS
+llama3.2:3b,P07,2,27.5,stop,2269,2195,True,"FAIL: week count mismatch: expected 1, got 7"
+llama3.2:3b,P07,3,21.7,stop,2269,1753,True,PASS
+llama3.2:3b,P07,4,32.3,stop,2266,2588,True,PASS
+llama3.2:3b,P07,5,24.7,stop,2269,2079,True,PASS
+llama3.2:3b,P07,6,13.5,stop,2269,1164,True,"FAIL: week count mismatch: expected 1, got 3"
+llama3.2:3b,P07,7,23.8,stop,2265,2054,True,"FAIL: week count mismatch: expected 1, got 7"
+llama3.2:3b,P07,8,26.2,stop,2271,2185,True,"FAIL: week count mismatch: expected 1, got 8"
+llama3.2:3b,P09,1,27.1,stop,2271,2229,True,PASS
+llama3.2:3b,P09,2,9.9,stop,2271,846,True,"FAIL: week 2: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P09,3,10.4,stop,2271,877,True,"FAIL: week 3: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P09,4,48.8,length,2268,4096,False,NO_JSON: JSONDecodeError
+llama3.2:3b,P09,5,16.9,stop,2271,1445,True,"FAIL: week count mismatch: expected 1, got 4"
+llama3.2:3b,P09,6,10.2,stop,2271,803,True,"FAIL: week 6: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P09,7,37.1,stop,2267,3136,True,"FAIL: week count mismatch: expected 1, got 7"
+llama3.2:3b,P09,8,27.8,stop,2273,2381,True,"FAIL: week count mismatch: expected 1, got 8"
+llama3.2:3b,P12,1,26.0,stop,2304,2226,True,PASS
+llama3.2:3b,P12,2,9.5,stop,2304,806,True,"FAIL: week 2: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P12,3,22.1,stop,2304,1906,True,"FAIL: week count mismatch: expected 1, got 6"
+llama3.2:3b,P12,4,49.0,length,2301,4096,False,NO_JSON: JSONDecodeError
+llama3.2:3b,P12,5,49.2,length,2304,4096,False,NO_JSON: JSONDecodeError
+llama3.2:3b,P12,6,24.2,stop,2304,2070,True,PASS
+llama3.2:3b,P12,7,23.3,stop,2300,2014,True,PASS
+llama3.2:3b,P12,8,40.5,stop,2306,3194,True,"FAIL: week count mismatch: expected 1, got 8"
+llama3.2:3b,P13,1,25.2,stop,2285,1946,True,"FAIL: week count mismatch: expected 1, got 8"
+llama3.2:3b,P13,2,23.8,stop,2285,2016,True,PASS
+llama3.2:3b,P13,3,23.4,stop,2285,1966,True,"FAIL: week count mismatch: expected 1, got 6"
+llama3.2:3b,P13,4,21.2,stop,2282,1830,True,PASS
+llama3.2:3b,P13,5,22.8,stop,2285,1970,True,PASS
+llama3.2:3b,P13,6,22.6,stop,2285,1943,True,PASS
+llama3.2:3b,P13,7,22.4,stop,2281,1929,True,PASS
+llama3.2:3b,P13,8,29.6,stop,2287,2534,True,"FAIL: week count mismatch: expected 1, got 8"

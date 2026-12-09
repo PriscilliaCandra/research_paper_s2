@@ -1,0 +1,19 @@
+{
+ "model": "llama3.2:3b",
+ "profile": "P07",
+ "num_ctx": 32768,
+ "num_predict": 24000,
+ "wall_s": 84.7,
+ "done_reason": "stop",
+ "prompt_tokens": 8032,
+ "output_tokens": 2042,
+ "prompt_eval_s": 17.6,
+ "eval_s": 34.6,
+ "tok_per_s": 59.0,
+ "load_s": 32.3,
+ "raw_chars": 9126,
+ "json_ok": true,
+ "validator": "FAIL: week count mismatch: expected 8, got 1",
+ "raw_head": "```json\n{\n  \"coach_overview\": \"Congratulations, coach! You've been assigned a beginner male runner aiming to break the 34:40 barrier in their 5K race. With 8 weeks of training, our goal is to build aerobic base, improve lactate threshold clearance, and increase running economy. Through a structured, personalized training plan, we'll work together to enhance the runner's endurance, speed, and overa",
+ "raw_tail": " the long run threshold.\"\n    ],\n    \"ai_personalization_additions\": \"The AI system adapted the training plan to include personalized pacing guidance, warm-up and cool-down protocols, and injury prevention strategies tailored to the runner's experience level and reported limitations. These additions aim to optimize the runner's performance while minimizing the risk of injury or burnout.\"\n  }\n}\n```"
+}

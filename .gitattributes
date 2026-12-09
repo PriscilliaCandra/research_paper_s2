@@ -1,0 +1,2 @@
+# keep file bytes unchanged so MANIFEST.sha256 stays valid
+* -text

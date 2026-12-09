@@ -1,0 +1,18 @@
+profile P07 baseline chars 22653 prompt chars 34254
+{
+ "model": "llama3.2:3b",
+ "profile": "P07",
+ "num_ctx": 32768,
+ "num_predict": 24000,
+ "wall_s": 84.7,
+ "done_reason": "stop",
+ "prompt_tokens": 8032,
+ "output_tokens": 2042,
+ "prompt_eval_s": 17.6,
+ "eval_s": 34.6,
+ "tok_per_s": 59.0,
+ "load_s": 32.3,
+ "raw_chars": 9126,
+ "json_ok": true,
+ "validator": "FAIL: week count mismatch: expected 8, got 1"
+}

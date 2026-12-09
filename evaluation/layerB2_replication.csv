@@ -1,0 +1,11 @@
+﻿model,profile,wall_s,done_reason,prompt_tokens,output_tokens,tok_per_s,json_ok,weeks_in_output,validator
+qwen2.5:3b,P02,26.8,stop,8282,1107,74.5,True,1,"FAIL: week count mismatch: expected 8, got 1"
+qwen2.5:3b,P07,39.9,stop,8280,2703,73.2,True,8,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P09,51.3,stop,8282,3502,72.6,True,8,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+qwen2.5:3b,P12,15.3,stop,8619,898,73.5,True,1,"FAIL: week count mismatch: expected 8, got 1"
+qwen2.5:3b,P13,17.5,stop,8452,1063,73.4,True,1,"FAIL: week count mismatch: expected 8, got 1"
+llama3.2:3b,P02,263.3,stop,8032,12601,49.8,True,8,PASS
+llama3.2:3b,P07,32.9,stop,8032,1693,58.6,True,1,"FAIL: week count mismatch: expected 8, got 1"
+llama3.2:3b,P09,63.6,stop,8034,3429,57.0,True,8,"FAIL: week 1: workout count mismatch: expected 7, got 1"
+llama3.2:3b,P12,34.3,stop,8305,1766,57.6,True,1,"FAIL: week count mismatch: expected 8, got 1"
+llama3.2:3b,P13,187.7,stop,8195,9437,51.3,True,8,"FAIL: week 3: distance_km changed on Wednesday: expected 10.5, got 10.0"

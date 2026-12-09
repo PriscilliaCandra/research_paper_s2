@@ -1,0 +1,12 @@
+Environment used to CHECK this package (not a record of the experiment runs):
+Python 3.11.9
+Windows 10
+pydantic==2.13.5
+pydantic-settings: not installed
+fastapi==0.141.1
+sqlalchemy==2.1.1
+pytest==9.1.1
+httpx==0.28.1
+email-validator==2.3.0
+
+Experiment runs: Python and operating-system versions were not recorded. Dependencies: code/*/backend/requirements.txt.

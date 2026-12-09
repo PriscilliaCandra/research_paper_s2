@@ -1,0 +1,13 @@
+diff --git a/backend/app/rules/generator.py b/backend/app/rules/generator.py
+--- a/backend/app/rules/generator.py
++++ b/backend/app/rules/generator.py
+@@ -218,7 +218,8 @@ def distribute_workouts_across_week(
+     
+     # Pick quality workout day (Tuesday or Wednesday, not adjacent to long run if possible)
+     potential_quality_days = [d for d in ["Tuesday", "Wednesday", "Thursday"] if d in active_days_set and d != long_run_day]
+-    quality_day = potential_quality_days[0] if potential_quality_days else [d for d in active_days_set if d != long_run_day][0]
++    # Fallback follows week order: iterating the set would vary with PYTHONHASHSEED.
++    quality_day = potential_quality_days[0] if potential_quality_days else [d for d in DAYS_OF_WEEK if d in active_days_set and d != long_run_day][0]
+ 
+     workouts: List[WorkoutItem] = []
+ 

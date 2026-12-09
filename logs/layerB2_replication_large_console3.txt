@@ -1,0 +1,5 @@
+{'model': 'llama3.1:8b', 'profile': 'P07', 'wall_s': 349.4, 'done_reason': 'stop', 'prompt_tokens': 8022, 'output_tokens': 2371, 'tok_per_s': 8.2, 'json_ok': True, 'weeks_in_output': 8, 'validator': 'FAIL: week 1: workout count mismatch: expected 7, got 1'}
+{'model': 'llama3.1:8b', 'profile': 'P09', 'wall_s': 393.7, 'done_reason': 'stop', 'prompt_tokens': 8024, 'output_tokens': 3094, 'tok_per_s': 8.0, 'json_ok': True, 'weeks_in_output': 8, 'validator': 'FAIL: week 1: workout count mismatch: expected 7, got 1'}
+{'model': 'llama3.1:8b', 'profile': 'P12', 'wall_s': 258.6, 'done_reason': 'stop', 'prompt_tokens': 8295, 'output_tokens': 2053, 'tok_per_s': 8.2, 'json_ok': True, 'weeks_in_output': 1, 'validator': 'FAIL: week count mismatch: expected 8, got 1'}
+{'model': 'llama3.1:8b', 'profile': 'P13', 'wall_s': 268.3, 'done_reason': 'stop', 'prompt_tokens': 8185, 'output_tokens': 2137, 'tok_per_s': 8.2, 'json_ok': True, 'weeks_in_output': 8, 'validator': 'FAIL: week 1: workout count mismatch: expected 7, got 1'}
+written layerB2_replication_large.csv

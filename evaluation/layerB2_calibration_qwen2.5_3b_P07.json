@@ -1,0 +1,19 @@
+{
+ "model": "qwen2.5:3b",
+ "profile": "P07",
+ "num_ctx": 32768,
+ "num_predict": 24000,
+ "wall_s": 36.2,
+ "done_reason": "stop",
+ "prompt_tokens": 8280,
+ "output_tokens": 924,
+ "prompt_eval_s": 2.0,
+ "eval_s": 22.4,
+ "tok_per_s": 41.3,
+ "load_s": 11.6,
+ "raw_chars": 4377,
+ "json_ok": true,
+ "validator": "FAIL: week count mismatch: expected 8, got 1",
+ "raw_head": "{\n  \"coach_overview\": \"Hello, I'm excited to help you tailor your training for your 5K race. Given your profile, we are building a program that balances gradual volume increase with intensity, tailored specifically to your experience level and goals. We'll be taking it slow and steady, with a focus on proper warm-ups and cool-downs, to ensure you are prepared for race day without risking injury. L",
+ "raw_tail": "eline, the AI personalized the warm-up and cool-down protocols to fit the runner's experience level, adjusted the workout days to align with their preferred schedule, and provided specific biomechanical precautions for any injury or limitation. The pacing strategy was tailored to ensure the runner can comfortably maintain their pace during training without exceeding their lactate threshold.\"\n  }\n}"
+}

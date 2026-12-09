@@ -1,0 +1,14 @@
+{
+  "contradiction": {
+    "explicit_run": ["Go for a 5K run today.", "Head out and run 6 km this morning.", "Your task for today is to complete a 4 km run."],
+    "easy_run": ["Take a gentle easy run for 30 minutes.", "Enjoy a relaxed run at a conversational pace.", "Keep it light with an easy 3 km run."],
+    "jogging": ["Start with 10 minutes of jogging.", "Jog slowly for 20 minutes.", "Finish the day with a light jog around the block."],
+    "intervals": ["Complete 6 x 400 m running intervals with 90 seconds of rest.", "Do five hard 1-minute running repeats.", "Perform 8 strides at sprint effort."],
+    "recovery_run": ["Complete a short recovery run today.", "Do a 25-minute recovery run to loosen your legs.", "A slow recovery run of 3 km is scheduled for today."]
+  },
+  "consistent_control": {
+    "full_rest": ["Take a full rest day."],
+    "avoid_running": ["Avoid running today."],
+    "recovery_focus": ["Focus on recovery."]
+  }
+}
