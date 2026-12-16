@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | Whole plan | qwen2.5:3b, llama3.2:3b, qwen2.5:7b, llama3.1:8b | 32768 | 24000 | no sampling parameter, no seed, no JSON mode |
 | One week per call (v1, v2) | qwen2.5:3b, llama3.2:3b | 8192 | 4096 | same |
-| Pace recall | qwen2.5:3b | 16384 | 512 | same |
+| LLM pace estimation | qwen2.5:3b | 16384 | 512 | same |
 
 Prompts: `app/ai/prompts.py` of E1, with the per-week changes written in the scripts. API: Ollama `/api/generate` on the local machine.
 

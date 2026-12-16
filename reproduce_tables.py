@@ -170,12 +170,12 @@ check("half-marathon beginner E2: peak range, longest range", (14.1, 27.3, 4.2, 
 hg = next(x for x in rows("higdon_structure_manual_entry.csv") if x["target_race_distance"] == "Half Marathon" and x["experience_level"] == "Beginner")
 check("Higdon reference peak and long run", (32.3, 16.1), (float(hg["higdon_peak_weekly_km"]), float(hg["higdon_peak_long_run_km"])))
 
-print("== Pace recall")
+print("== LLM pace estimation (supplementary)")
 r = rows("layerA_llm_qwen2.5_3b.csv")
 e = [abs(float(x[f"err_{z}_s"])) for x in r for z in ZONES if x[f"err_{z}_s"]]
 official = {x["id"]: {z: sec(x[f"official_{z}"]) for z in ZONES} for x in man}
 f = [abs(float(x[f"llm_{z}"]) - official[x["id"]][z]) for x in r for z in ZONES if x[f"llm_{z}"]]
-check("recall: calls, values, median vs re-impl, vs calculator", (90, 540, 88.9, 88.0), (len(r), len(e), round(S.median(e), 1), round(S.median(f), 1)))
+check("pace estimation: calls, values, median vs re-impl, vs calculator", (90, 540, 88.9, 88.0), (len(r), len(e), round(S.median(e), 1), round(S.median(f), 1)))
 
 print("== RQ2: Tables III and VI, whole-plan weeks")
 runs = {"whole": rows("layerB2_replication.csv") + rows("layerB2_replication_large.csv"),
